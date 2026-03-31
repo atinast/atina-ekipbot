@@ -1,0 +1,9 @@
+{
+  "name": "atina-ekip-bot",
+  "version": "1.0.0",
+  "description": "Atina Developer - Ekip Yönetim Botu",
+  "main": "index.js",
+  "dependencies": {
+    "discord.js": "^14.13.0"
+  }
+}
